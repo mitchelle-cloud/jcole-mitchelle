@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About J. Cole</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background-color: dimgray;
+      color: #333;
+      padding: 40px;
+    }
+    #overview{
+       max-width: 900px;
+      margin: auto;
+      background:dimgray;
+      padding: 20px 30px;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px darkred;
+    }
+    #overview img{
+      float:left;
+      width: 200px;
+      margin-right: 20px;
+      margin-bottom: 10px;
+      border-radius: 8px;
+    }
+    #overview h2{
+      margin-top: 0;
+      color: black;
+    }
+    #overview::after{
+      content: "";
+      display: block;
+      clear: both;
+    }
+
+    #about {
+      max-width: 900px;
+      margin: auto;
+      background:dimgray;
+      padding: 20px 30px;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px darkred;
+    }
+
+    #about img {
+      float: left;
+      width: 200px;
+      margin-right: 20px;
+      margin-bottom: 10px;
+      border-radius: 8px;
+    }
+
+    #about h2 {
+      margin-top: 0;
+      color: black;
+    }
+
+    /* Clear float after the section */
+    #about::after {
+      content: "";
+      display: block;
+      clear: both;
+    }
+    #background{
+      max-width: 900px;
+      margin: auto;
+      background:dimgray;
+      padding: 20px 30px;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px darkred;
+    }
+    #background img{
+      float: left;
+      width: 200px;
+      margin-right: 20px;
+      margin-bottom: 10px;
+      border-radius: 8px;
+    }
+    #background h2{
+      margin-top: 0;
+      color: black;
+    }
+    #background::after{
+      content:"" ;
+      display:block ;
+      clear:both ;
+    }
+    #career{
+      max-width: 900px;
+      margin: auto;
+      background:dimgray;
+      padding: 20px 30px;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px darkred;
+    }
+    #career img{
+      float: left;
+      width: 200px;
+      margin-right: 20px;
+      margin-bottom: 10px;
+      border-radius: 8px;
+    }
+    #career h2{
+      margin-top: 0;
+      color: black;
+    }
+    #career::after{
+      content: "";
+      display: block;
+      clear: both;
+    }
+    #impact{
+      max-width: 900px;
+      margin: auto;
+      background:dimgray;
+      padding: 20px 30px;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px darkred;
+    }
+    #impact img{
+      float: left;
+      width: 200px;
+      margin-right: 20px;
+      margin-bottom: 10px;
+      border-radius: 8px;
+    }
+    #impact h2{
+      margin-top: 0;
+      color: black;
+    }
+    #impact::after{
+      content: "";
+      display:block;
+      clear: both;
+    }
+
+
+    @media (max-width: 600px) {
+      #about img {
+        float: none;
+        display: block;
+        margin: 0 auto 20px auto;
+        width: 80%;
+      }
+    }
+    .hero{
+        background-image: url(images.html/pexels-szymon-shields-1503561-36092374.jpg);
+        background-size: cover;
+        background-position: center;
+        height: 100vh;
+        display: flex;
+        align-items: left;
+        justify-content: left;
+        text-align: left;
+        position: relative;
+        color:darkgrey;
+        box-shadow: 0 4px 12px darkred;
+        width: 100%;
+        border-radius: 8px;
+        padding: 20px 30px;
+      
+    }
+    img{
+      transition: transform 0.3s ease;
+    }
+    img:hover{
+      transform: scale(1.05);
+    }
+    .hero-text{
+        position: relative;
+        font-size: 3rem;
+        padding: 20px;
+    }
+    nav{
+        background-color:darkred;
+        padding: 10px;
+        display: flex;
+        gap: 20px;
+    }
+    nav a{
+        color: black;
+        text-decoration: none;
+        font-size: 18px;
+        transition: 0.3s;
+    }
+    nav a:hover{
+        color: lightblue;
+    }
+    .contact{
+      display: flex;
+      justify-content: center;
+      padding: 40px 20px;
+        button{
+            background:darkred;
+            color: black;
+            padding:12px 25px;
+            border-radius: 30px;
+            transition: 0.3s;
+        }
+        button:hoover{
+            transform: scale(1.05);
+            opacity:0.9;
+        }
+        textarea{
+            width: 70%;
+            min-height:150px;
+            resize: horizontal;
+            border-radius: 8px;
+            font-size: 16px;
+            line-height: 1.6;
+            padding: 15px;
+        }
+        body{
+            background-color: dimgray;
+            max-width: 900px;
+            margin: auto;
+            padding: 20px ;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px darkred;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+    }
+    .contact-card{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      max-width: 1000px;
+      background: dimgray;
+      padding: 20px;
+      box-shadow: 0 4px 12px;
+      border-radius: 8px;
+    }
+    .contact-info{
+      flex: 1;
+      min-width: 300px;
+    }
+    .logo{
+      width: 50px;
+      height: 40px;
+      border-radius: 5px;
+      gap: 20px;
+      background-color: black;
+    }
+    footer{
+      background-color: darkred;
+      padding: 30px;
+      text-align: center;
+    }
+    @media(max-width:768px){
+      body{
+        background-color: darkgray;
+      }
+      .header{
+        flex-direction: column;
+        gap: 10px;
+      }
+    }
+    .header{
+    background-color:darkgray;
+    padding: 20px;
+    text-align: center;
+    align-items: center;
+    display: flex;
+    position: sticky;
+    justify-content: space-between;
+    box-shadow: 0 4px 20px darkred;
+    background:dimgray;
+    backdrop-filter: blur(10px);
+    }
+    nav a{
+    margin: 0 20px;
+    text-decoration: none;
+    color: black;
+    font-size: 1rem;
+    position: relative;
+    transition: 0.3s;
+    }
+    nav a.active{
+      color: indianred;
+    }
+    nav a:hover::after{
+    background-color: darkred;
+    color:dimgrey;
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+    }
+    .map-container{
+      flex: 1;
+      min-width:300px;
+      overflow: hidden;
+      border-radius: 8px;
+    }
+    .map-container iframe{
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+      min-height: 300px;
+
+    }
+    .map-container iframe:hover{
+      transform: scale(1.02);
+      transition: transform 0.3s ease;
+    }
+    .contact-info{
+      flex: 1;
+      min-width: 250px;
+    }
+
+    
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="logos">Mikipedia</div>
+    <nav>
+        <a href="#overview" class="active">Overview</a>
+        <a href="#about" class="active">About</a></li>
+        <a href="#background" class="active">Background</a></li>
+        <a href="#career" class="active">Career</a></li>
+        <a href="#impact" class="active">Impact</a></li>
+    </nav>
+  </header>
+    <div class="hero">
+        <div class="hero-text">
+            J.Cole
+        </div>
+
+    </div>
+<section id="overview">
+  <img src="images.html/4kjcole.jpg" alt="J. Cole">
+  <h2>Overview</h2>
+<p>J. Cole, born Jermaine Lamarr Cole in 1985 in Frankfurt, Germany, is an acclaimed American hip-hop artist, writer, and producer. He gained recognition with his debut album, *Cole World: The Sideline Story*, released in 2011, which debuted at the top of the Billboard 200. Cole's work is characterized by introspective lyrics and has earned him significant accolades, including a Grammy Award for Best Rap Song in 2020. He was the first artist signed to Jay-Z's Roc Nation label, which marked a significant milestone in his career.</p> 
+</section>
+  <section id="about">
+    <img src="images.html/jcoleabout.jpg" alt="J. Cole">
+    <h2>About</h2>
+    <p>
+      J. Cole is an acclaimed rapper, singer, and producer known for his introspective lyrics and storytelling prowess. 
+      Hailing from Fayetteville, North Carolina, he rose to prominence with his mixtapes before signing with Roc Nation. 
+      His music blends sharp social commentary, personal reflection, and compelling beats, earning him multiple platinum albums and critical acclaim. 
+      Beyond music, he is recognized for his authenticity, activism, and nurturing upcoming talent through his label, Dreamville Records.
+    </p>
+    <p>
+      Over the years, J. Cole has become one of the most influential voices in hip-hop, consistently balancing commercial success with thought-provoking content. 
+      His commitment to genuine artistry and social issues has earned him respect from fans and peers alike.
+    </p>
+  </section>
+  <section id="background">
+    <img src="images.html/jcoleabout2.jpg" alt="J Cole">
+    <h2>Background</h2>
+    <p>J. Cole was born Jermaine Lamarr Cole on an American military base in Frankfurt, Germany, in 1985 to an African American father and German mother.
+
+Following his parents' divorce, Cole and his mother moved to a trailer park in the North Carolina suburb of Fayetteville. Cole was a gifted student as a child, one whose active interest in academics began in elementary school. He was also a talented basketball player and initially dreamed of becoming a professional athlete until his interest in hip-hop began at around the age of twelve, at which point he began compiling rhymes in a collection of notebooks. When he was fifteen, Cole's mother purchased him a drum machine so he could create rhythms to rap over.</p>
+<p>Cole attended Fayetteville's Terry Sanford High School, where he excelled academically while posting his early rap songs online under the pseudonym Therapist. After high school, Cole enrolled in St. John's University in New York City while continuing to write music. He graduated in 2007 magna cum laude with a major in communication and a minor in business.
+
+Cole remained in New York after graduation and worked as a part-time newspaper ad salesman. He continued to make home recordings of his rhymes in the evenings. Still struggling to make ends meet, Cole took on a second job as a bill collector.</p>
+<p>The young rapper was so desperate to have his music heard by someone in the music business that he waited outside the New York City studio where rap mogul Jay-Z was recording to try to give him a copy of his recordings. After a three-hour wait, Cole tried to hand Jay-Z a tape but was flatly rejected by the superstar. Rather than feeling discouraged, the experience drove Cole to work harder, and a year later Jay-Z requested a meeting with Cole after hearing one of his songs through Jive Records executive Mark Pitts. Five weeks later, Cole was offered a record deal with Jay-Z's label Roc Nation and was the first artist to sign with the label. Several weeks after that, Jay-Z asked Cole to collaborate and perform on the single "A Star Is Born," which would appear on Jay-Z's album The Blueprint 3 (2009).</p>
+    
+  </section>
+  <section id="career">
+    <img src="images.html/jcoleback.jpg" alt="J Cole">
+    <h2>Career</h2>
+    <p>J. Cole's collaboration with Jay-Z opened the door to other opportunities, such as working with successful hip-hop artists Wale, Talib Kweli, and Hi-Tek. Cole also released two mixtapes, The Warm Up (2009) and Friday Night Lights (2010), handling the majority of the production on the latter.</p>
+    <p>Cole's full-length major-label debut, Cole World: The Sideline Story, was released in September 2011 and reached the top of the Billboard 200 chart. His status as a protégé of Jay-Z, one of the world's most popular and successful rap artists, increased advanced sales. Cole was joined on the album with notable hip-hop artists Drake, Missy Elliot, and Trey Songz, as well as his mentor, Jay-Z.</p>
+    <p>Cole World was favorably received by critics. Spin magazine hailed the release's shining production and credits the album with establishing J. Cole as a competent and engaging rapper despite being the maiden artist on the label of an industry heavyweight.My personal favourite.</p>
+    <p>Cole received a Grammy nomination for best new artist in 2012. His second album, Born Sinner, was released in June 2013 to widespread critical praise. During its third week of release, it moved from the second to the first spot on the Billboard 200, surpassing albums by veteran rappers Kanye West and Wale.
+
+With his next album, released in 2014, Cole changed tactics and moved away from trying to make commercial hits to focus on his roots. He did not incorporate any guest vocals into the tracks and insisted upon simple authenticity. While the album, 2014 Forest Hills Drive, received mixed reviews from critics, it steadily climbed the charts after its initial release to become certified platinum in just a few months. Many praised him as the first rapper to reach this accomplishment with an album that did not have any features.</p>
+<p>Cole did feature on other artists' work, for example on a track by DJ Khaled released in 2016. Later that year Cole released his fourth album, 4 Your Eyez Only. Preceded by a short documentary film, Eyez, the album debuted at number one on the Billboard 200 chart. By early 2017 the record was certified platinum, joining all of his previous albums.
+
+In 2018 Cole released the album KOD, which was noted for its dark subject material, including depression and addiction. It received positive reviews and quickly proved popular with fans as well. It broke several records for online streaming and topped the charts on its debut, eventually earning platinum certification. The singles "KOD" and "ATM" also had chart success, appearing in the top ten on the Billboard Hot 100 and setting or tying several chart records.</p>
+<p>Cole's next project was Revenge of the Dreamers III (2019), an installment in a series of compilation albums featuring artists from Cole's Dreamville Records label. He recorded the track that served as the album's lead single, "Middle Child," titled in reference to his feeling in between generations of rap artists. The song would eventually reach number four on the Billboard Hot 100. The compilation album topped the Billboard 200, and a documentary film about the making of the record was also released in 2019.</p>
+<p>Continuing to receive critical acclaim, Cole earned four nominations at the 62nd Grammy Awards in early 2020. These included best rap performance for "Middle Child" as well as his collaboration on "Down Bad" (another track from Revenge of the Dreamers III), best rap/sung performance for "The London" with Young Thug and Travis Scott, and best rap song for "A Lot" with 21 Savage. "A Lot" brought Cole his first Grammy win, and the track also won several BET Hip Hop Awards.
+
+Also in 2020, Cole released the single "Snow on tha Bluff" soon after the death of George Floyd. The controversial song led to disagreements with other rappers. During the same year, he released the EP Lewis Street, which contained two new singles. "The Climb Back" and "Lion King on Ice." </p>
+<p>In 2021, he released The Off-Season. Featuring guest appearances from 21 Savage, Lil Baby, 6lack, and others, the album reached the top of US Billboard 200 and included five top-ten singles: "My Life," "Amari," "Pride Is the Devil," "95 South," and "Interlude." In 2022, the rapper released D-Day: A Gangsta Grillz Mixtape, which reached number eleven on the Billboard 200.
+
+Cole released the mixtape Might Delete Later in 2024. In one song on the album, "7 Minute Drill," Cole criticized rapper Kendrick Lamar. However, Cole later apologized and removed the song from streaming platforms. </p>
+
+
+  </section>
+  <section id="impact">
+    <img src="images.html/jcolealbums.jpg" alt="J Cole">
+    <h2>Impact</h2>
+    <p>J. Cole's meteoric rise to the top of the hip-hop world differed extensively from the majority of his contemporaries. A product of his own relentless hard work and artistic passion, Cole's musical approach is founded in his extensive knowledge of the genre and an appreciation of its place in music history. His weighty narratives, clever puns, and in-depth lyrical introspection have earned him respect and admiration among contemporary and seasoned rappers.</p>
+  </section>
+  <section class="contact">
+      <div class="contact-card">
+        <div class=contact-info>
+          <h2>Comments!</h2>
+          <p>Send Us Your Response Through:</p>
+            <input type="text" placeholder="Your Name"> <br> <br>
+            <input type="email" placeholder="Your Email"> <br> <br>
+            <textarea placeholder="Your Message"></textarea><br>
+            <button>Submit</button>
+        </div>
+        <div class="map-container">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6688143.476637388!2d-85.15332370480526!3d35.06436238588259!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88541fc4fc381a81%3A0xad3f30f5e922ae19!2sNorth%20Carolina%2C%20USA!5e0!3m2!1sen!2ske!4v1773917106792!5m2!1sen!2ske" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>" frameborder="0"></iframe>
+        </div>
+    </div>
+  </div>
+  </section>
+    <footer class="bg-dark text-white text-center p-3">
+        <p>© 2026 J. Cole</p>
+        <a href="https://x.com" target="_blank">
+        <img src="images.html/xlogo.png" alt="" class="logo">
+        </a>
+        <a href="https://youtube.com" target="_blank">
+        <img src="images.html/youtubelogo.png" alt="" class="logo">
+        </a>
+        <a href="https://pinterest.com" target="_blank">
+        <img src="images.html/pinterestlogo.png" alt="" class="logo">
+        </a>
+        <a href="https://spotify.com" target="_blank">
+        <img src="images.html/spotifylogo.png" alt="" class="logo">
+        </a>
+        <a href="https://instagram.com" target="_blank">
+        <img src="images.html/iglogo.png" alt="" class="logo"> <br> <br>
+        </a>
+    </footer>
+
+
+</body>
+</html>
